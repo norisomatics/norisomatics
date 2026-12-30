@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>norisomatics · Somatic movement with Nori in Curaçao</title>
+<meta name="description" content="Embodied well-being through mindful movement. Pilates, functional strength and energy practice (Zhineng Qigong) with Nori: group classes in Curaçao, 1:1 and online sessions.">
+<meta property="og:title" content="norisomatics · Pause. Observe. Move.">
+<meta property="og:description" content="Pilates, strength and energy practice with Nori in Curaçao and online.">
+<meta property="og:image" content="images/watercolour.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <a class="logo" href="#top">norisomatics</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#offerings">Practices</a>
+      <a href="#about">About</a>
+      <a href="#work">Work with me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-solid" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <div class="kicker">Curaçao &amp; online</div>
+        <h1>Pause.<br>Observe.<br>Move.</h1>
+        <p class="lead">Embodied well-being through mindful movement.</p>
+        <a class="btn btn-solid" href="#work">Classes &amp; sessions</a>
+        <a class="btn btn-line" href="#about">About me</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="pause">
+    <div class="wrap two">
+      <h2>Mind in body</h2>
+      <div>
+        <p>Conscious movement, with attention to the mind in the body.</p>
+        <p>I teach small classes and 1:1 sessions, in Curaçao and online.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="approaches" id="offerings">
+    <div class="wrap">
+      <h2>Two ways to practise</h2>
+      <div class="cards offer-cards">
+        <article class="card">
+          <div class="tag">Strength · posture · mobility</div>
+          <h3>Mindful Pilates</h3>
+          <p>Mindful Pilates classes with functional strength.</p>
+          <p class="note">Functional strength: dates to follow.</p>
+        </article>
+        <article class="card">
+          <div class="tag">Energy · balance · vitality</div>
+          <h3>Zhineng Qigong</h3>
+          <p>Slow, mindful movement, breath and attention, to cultivate energy, balance and vitality.</p>
+          <p class="note">Tai Chi for Health: coming later.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap two">
+      <img src="images/nori-shore.jpg" alt="Nori practising Qigong on a rock at the shore in Curaçao" width="1080" height="1072" loading="lazy">
+      <div>
+        <h2>Hi, I’m Nori</h2>
+        <p>I’m a movement teacher living in Curaçao. My work centres on <strong>embodied awareness</strong>: experiencing life through our bodies, rather than only through our thoughts.</p>
+        <p>My practice draws from Pilates, Zhineng Qigong and the Alexander Technique.</p>
+        <p>I’m currently working on my MSc Psychology dissertation, researching the role of somatic movement in everyday life.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>How to work with me</h2>
+      <div class="work-grid" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+        <div class="work plain">
+          <img src="images/watercolour-hills.jpg" alt="Watercolour of soft misty hills by the water" width="762" height="464" loading="lazy">
+          <div class="body">
+            <div class="tag">Online &amp; Curaçao</div>
+            <h3>1:1 sessions</h3>
+            <p>Online, wherever you are. Or in Curaçao: visit me in my studio, opening soon.</p>
+            <a class="btn btn-solid" href="#contact">Ask about a session</a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="images/group-outdoors.jpg" alt="A group standing outdoors among palm trees, ready to practise" width="1200" height="800" loading="lazy">
+          <div class="body">
+            <div class="tag">Curaçao</div>
+            <h3>Group classes</h3>
+            <p>Join one of my existing classes, or one of my small special classes for women in studio odú, opening soon.</p>
+            <a class="btn btn-solid" href="https://www.instagram.com/norisomatics/">See current classes</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>Questions or bookings? Send me a message.</p>
+      <a class="email" href="mailto:info@norisomatics.com">info@norisomatics.com</a>
+      <a class="btn" href="mailto:info@norisomatics.com">Send an email</a>
+      <a class="btn" href="https://www.instagram.com/norisomatics/">Instagram</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>The information and practices shared through norisomatics support well-being, self-awareness and personal development. They are not a substitute for medical care, psychological treatment or psychotherapy.</p>
+    <p>© 2026 Nora van Niejenhuis · <a href="disclaimer.html">Disclaimer &amp; privacy</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const header = document.querySelector('header');
+  const toggle = document.querySelector('.menu-toggle');
+  toggle.addEventListener('click', () => {
+    const open = header.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => {
+    header.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+}
+</script>
+</body>
+</html>
