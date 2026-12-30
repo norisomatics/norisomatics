@@ -74,11 +74,7 @@ section h2 { font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; margin-bott
 .about img { border-radius: 20px; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 40% center; }
 .about p { font-size: 18px; color: #3d3c35; }
 .about strong { color: var(--sage-dark); font-weight: 600; }
-.training-title { font-size: 24px; margin: 28px 0 10px; }
-.training { list-style: none; padding: 0; margin: 0; font-size: 16px; line-height: 1.5; color: #3d3c35; }
-.training li { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid #e3cbc4; }
-.training span { color: var(--muted); }
-.training b { display: block; font-weight: 600; color: var(--sage-dark); }
+.about p.trained { font-size: 15px; color: var(--muted); margin: 22px 0 0; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .tags span { background: #fff; border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 500; }
 
